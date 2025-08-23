@@ -1,3 +1,6 @@
+Mass General Hospital/Harvard University Projects
+	Jarratt, C., Fortgang R.G. (Submitted) Examining Past-Year Alcohol Behavior Changes and Suicidal Ideation Among U.S. Alcohol Users. Association for Behavioral and Cognitive Therapies, Suicide and Self-Injury Special Interest Group, New Orleans, LA. 
+
 Syracuse University Projects: 
 	Jarratt, C., Carlin, V., Nam, JK., Ditre, J. (2025, May 24). Elevated Risk of Suicidal Ideation Among Veterans Who Reported Increased Drug Use During COVID-19. 2025 Association for Psychological Science Annual Convention, Washington DC. 
 	Jarratt, C., Litt, S., Carlin, V., Ditre, J. (2025, April 18) Rescue Ready: Personalized Narcan Training. 2025 Syracuse University Neuroscience and Health Behavior Research Day, Syracuse, NY. 
